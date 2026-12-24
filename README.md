@@ -245,4 +245,3 @@ Returns `204`.
 - There is no authentication or role-based access. The role switcher and security badge in the header are display only, and anyone who can reach the API can use it.
 - Scheduling an interview saves it but does not send a calendar invite or email.
 - Notifications in the header are still sample data.
-# Ats_Onboarding_Assignment
