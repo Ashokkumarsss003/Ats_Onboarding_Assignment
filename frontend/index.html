@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enterprise HRMS & Workforce Intelligence Platform</title>
+    <meta name="description" content="Talent Acquisition: ATS Pipeline and Onboarding" />
+    <meta property="og:title" content="Enterprise HRMS & Workforce Intelligence Platform" />
+    <meta property="og:description" content="Talent Acquisition: ATS Pipeline and Onboarding" />
+    <script>
+      // Gracefully ignore Vite client HMR WebSocket errors in iframe environment
+      window.addEventListener('error', function(e) {
+        if (e && (e.filename?.includes('@vite/client') || e.message?.includes('WebSocket') || e.message?.includes('failed to connect'))) {
+          e.stopImmediatePropagation();
+          e.preventDefault();
+        }
+      }, true);
+      window.addEventListener('unhandledrejection', function(e) {
+        if (e && e.reason && (e.reason.message?.includes('WebSocket') || String(e.reason).includes('@vite/client'))) {
+          e.stopImmediatePropagation();
+          e.preventDefault();
+        }
+      }, true);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
